@@ -118,7 +118,7 @@
       "x": 0,
       "y": 8,
       "floor": 1,
-      "label": "Pintu keluar barat",
+      "label": "Pintu Keluar Barat",
       "type": "exit"
     },
     {
@@ -126,7 +126,7 @@
       "x": 18,
       "y": 0,
       "floor": 1,
-      "label": "Pintu keluar utama",
+      "label": "Pintu Keluar Utama",
       "type": "exit"
     },
     {
@@ -134,7 +134,7 @@
       "x": 48,
       "y": 8,
       "floor": 1,
-      "label": "Pintu keluar timur",
+      "label": "Pintu Keluar Timur",
       "type": "exit"
     },
     {
