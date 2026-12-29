@@ -1,0 +1,399 @@
+{
+  "floorplan": "floorplan.json",
+  "total_cases": 15,
+  "cases": [
+    {
+      "id": "S1-1",
+      "group": "S1",
+      "description": "Rute normal dari Ruang 102",
+      "start": "R102",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_UTAMA",
+        "path": [
+          "R102",
+          "L1_K2",
+          "L1_LOBI",
+          "EXIT_UTAMA"
+        ],
+        "total_time_s": 10.83,
+        "distance_m": 13.0
+      }
+    },
+    {
+      "id": "S1-2",
+      "group": "S1",
+      "description": "Rute normal dari Ruang Administrasi",
+      "start": "ADM1",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_TIMUR",
+        "path": [
+          "ADM1",
+          "L1_K4",
+          "EXIT_TIMUR"
+        ],
+        "total_time_s": 9.17,
+        "distance_m": 11.0
+      }
+    },
+    {
+      "id": "S2-1",
+      "group": "S2",
+      "description": "Lantai 2 ke lantai 1 lewat Tangga A",
+      "start": "R201",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_BARAT",
+        "path": [
+          "R201",
+          "L2_K1",
+          "TGA2",
+          "TGA1",
+          "L1_K1",
+          "EXIT_BARAT"
+        ],
+        "total_time_s": 31.5,
+        "distance_m": 30.8
+      }
+    },
+    {
+      "id": "S2-2",
+      "group": "S2",
+      "description": "Lantai 2 dari Lab Komputer 2, Tangga B lebih dekat",
+      "start": "LAB2",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_TIMUR",
+        "path": [
+          "LAB2",
+          "L2_K3",
+          "L2_K4",
+          "TGB2",
+          "TGB1",
+          "L1_K4",
+          "EXIT_TIMUR"
+        ],
+        "total_time_s": 41.5,
+        "distance_m": 42.8
+      }
+    },
+    {
+      "id": "S3-1",
+      "group": "S3",
+      "description": "Akses Pintu Utama terbakar, harus pindah pintu",
+      "start": "R102",
+      "accessible": false,
+      "blocked_edges": [
+        [
+          "L1_LOBI",
+          "EXIT_UTAMA"
+        ]
+      ],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_BARAT",
+        "path": [
+          "R102",
+          "L1_K2",
+          "L1_K1",
+          "EXIT_BARAT"
+        ],
+        "total_time_s": 19.17,
+        "distance_m": 23.0
+      }
+    },
+    {
+      "id": "S3-2",
+      "group": "S3",
+      "description": "Tangga A terbakar, harus memutar ke Tangga B",
+      "start": "R201",
+      "accessible": false,
+      "blocked_edges": [
+        [
+          "TGA1",
+          "TGA2"
+        ]
+      ],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_TIMUR",
+        "path": [
+          "R201",
+          "L2_K1",
+          "L2_K2",
+          "L2_K3",
+          "L2_K4",
+          "TGB2",
+          "TGB1",
+          "L1_K4",
+          "EXIT_TIMUR"
+        ],
+        "total_time_s": 61.5,
+        "distance_m": 66.8
+      }
+    },
+    {
+      "id": "S3-3",
+      "group": "S3",
+      "description": "Tangga B terbakar, Lab Komputer 2 harus memutar ke Tangga A",
+      "start": "LAB2",
+      "accessible": false,
+      "blocked_edges": [
+        [
+          "TGB1",
+          "TGB2"
+        ]
+      ],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_BARAT",
+        "path": [
+          "LAB2",
+          "L2_K3",
+          "L2_K2",
+          "L2_K1",
+          "TGA2",
+          "TGA1",
+          "L1_K1",
+          "EXIT_BARAT"
+        ],
+        "total_time_s": 51.5,
+        "distance_m": 54.8
+      }
+    },
+    {
+      "id": "S4-1",
+      "group": "S4",
+      "description": "Pintu terdekat secara garis lurus bukan yang tercepat",
+      "start": "LAB1",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_TIMUR",
+        "path": [
+          "LAB1",
+          "L1_K3",
+          "L1_K4",
+          "EXIT_TIMUR"
+        ],
+        "total_time_s": 19.17,
+        "distance_m": 23.0
+      }
+    },
+    {
+      "id": "S4-2",
+      "group": "S4",
+      "description": "Jalur ke Pintu Timur berasap, Pintu Utama menjadi lebih cepat",
+      "start": "LAB1",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [
+        [
+          "L1_K3",
+          "L1_K4"
+        ]
+      ],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_UTAMA",
+        "path": [
+          "LAB1",
+          "L1_K3",
+          "L1_K2",
+          "L1_LOBI",
+          "EXIT_UTAMA"
+        ],
+        "total_time_s": 20.83,
+        "distance_m": 25.0
+      }
+    },
+    {
+      "id": "S4-3",
+      "group": "S4",
+      "description": "Koridor ke Tangga A padat dan berasap, Tangga B menjadi lebih cepat",
+      "start": "R202",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [
+        [
+          "L2_K1",
+          "L2_K2"
+        ]
+      ],
+      "crowd_edges": [
+        {
+          "edge": [
+            "L2_K1",
+            "L2_K2"
+          ],
+          "level": "padat"
+        },
+        {
+          "edge": [
+            "L2_K1",
+            "TGA2"
+          ],
+          "level": "padat"
+        }
+      ],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_TIMUR",
+        "path": [
+          "R202",
+          "L2_K2",
+          "L2_K3",
+          "L2_K4",
+          "TGB2",
+          "TGB1",
+          "L1_K4",
+          "EXIT_TIMUR"
+        ],
+        "total_time_s": 51.5,
+        "distance_m": 54.8
+      }
+    },
+    {
+      "id": "S5-1",
+      "group": "S5",
+      "description": "Kursi roda di lantai 1, Pintu Barat punya undakan",
+      "start": "R101",
+      "accessible": true,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_UTAMA",
+        "path": [
+          "R101",
+          "L1_K1",
+          "L1_K2",
+          "L1_LOBI",
+          "EXIT_UTAMA"
+        ],
+        "total_time_s": 20.83,
+        "distance_m": 25.0
+      }
+    },
+    {
+      "id": "S5-2",
+      "group": "S5",
+      "description": "Kursi roda di lantai 2, tidak ada ramp",
+      "start": "R201",
+      "accessible": true,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "no_path",
+        "exit": null,
+        "path": [],
+        "total_time_s": null,
+        "distance_m": null
+      }
+    },
+    {
+      "id": "S6-1",
+      "group": "S6",
+      "description": "Titik awal sudah di pintu keluar",
+      "start": "EXIT_UTAMA",
+      "accessible": false,
+      "blocked_edges": [],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "found",
+        "exit": "EXIT_UTAMA",
+        "path": [
+          "EXIT_UTAMA"
+        ],
+        "total_time_s": 0,
+        "distance_m": 0
+      }
+    },
+    {
+      "id": "S7-1",
+      "group": "S7",
+      "description": "Semua akses pintu keluar terbakar",
+      "start": "R102",
+      "accessible": false,
+      "blocked_edges": [
+        [
+          "L1_K1",
+          "EXIT_BARAT"
+        ],
+        [
+          "L1_LOBI",
+          "EXIT_UTAMA"
+        ],
+        [
+          "L1_K4",
+          "EXIT_TIMUR"
+        ]
+      ],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "no_path",
+        "exit": null,
+        "path": [],
+        "total_time_s": null,
+        "distance_m": null
+      }
+    },
+    {
+      "id": "S7-2",
+      "group": "S7",
+      "description": "Kedua tangga terbakar, pengguna di lantai 2",
+      "start": "R202",
+      "accessible": false,
+      "blocked_edges": [
+        [
+          "TGA1",
+          "TGA2"
+        ],
+        [
+          "TGB1",
+          "TGB2"
+        ]
+      ],
+      "smoke_edges": [],
+      "crowd_edges": [],
+      "expected": {
+        "status": "no_path",
+        "exit": null,
+        "path": [],
+        "total_time_s": null,
+        "distance_m": null
+      }
+    }
+  ]
+}

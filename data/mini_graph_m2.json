@@ -1,0 +1,30 @@
+{
+  "name": "Graf mini untuk hitungan manual M2",
+  "directed": false,
+  "units": "meter dan detik",
+  "parameters": {"v_datar": 1.2, "v_tangga": 0.7, "k_padat": {"lancar": 1.0, "sedang": 1.25, "padat": 1.5}, "k_asap": {"tidak": 1.0, "ringan": 1.5}, "tinggi_lantai": 4.0},
+  "conditions": {"start": "S", "accessible": false, "blocked_edges": [["B", "X1"]], "smoke_edges": [["E", "X2"]], "crowd_edges": [{"edge": ["A", "B"], "level": "sedang"}]},
+  "expected_heuristic": {"S": 14.14, "A": 10.0, "B": 5.0, "C": 7.07, "D": 5.0, "E": 10.0, "X1": 0.0, "X2": 0.0},
+  "expected": {"astar": {"path": ["S", "A", "C", "D", "X2"], "total_time_s": 20.0, "distance_m": 24.0, "hops": 4, "nodes_expanded": 5, "expansion_order": ["S", "A", "B", "C", "D"]}, "ucs": {"path": ["S", "A", "C", "D", "X2"], "total_time_s": 20.0, "distance_m": 24.0, "hops": 4, "nodes_expanded": 6, "expansion_order": ["S", "A", "C", "E", "B", "D"]}, "bfs": {"path": ["S", "E", "X2"], "total_time_s": 25.0, "distance_m": 24.0, "hops": 2, "nodes_expanded": 5, "expansion_order": ["S", "A", "E", "B", "C"]}},
+  "nodes": [
+    {"id": "S", "x": 0, "y": 0, "floor": 1, "label": "Titik awal", "type": "ruang"},
+    {"id": "A", "x": 6, "y": 0, "floor": 1, "label": "Persimpangan A", "type": "persimpangan"},
+    {"id": "B", "x": 12, "y": 0, "floor": 1, "label": "Persimpangan B", "type": "persimpangan"},
+    {"id": "C", "x": 6, "y": 6, "floor": 1, "label": "Koridor C", "type": "koridor"},
+    {"id": "D", "x": 12, "y": 6, "floor": 1, "label": "Persimpangan D", "type": "persimpangan"},
+    {"id": "E", "x": 0, "y": 12, "floor": 1, "label": "Koridor E", "type": "koridor"},
+    {"id": "X1", "x": 18, "y": 0, "floor": 1, "label": "Pintu Keluar X1", "type": "exit"},
+    {"id": "X2", "x": 12, "y": 12, "floor": 1, "label": "Pintu Keluar X2", "type": "exit"}
+  ],
+  "edges": [
+    {"from": "S", "to": "A", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "A", "to": "B", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "B", "to": "X1", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "A", "to": "C", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "C", "to": "D", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "B", "to": "D", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "D", "to": "X2", "distance": 6.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "S", "to": "E", "distance": 12.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true},
+    {"from": "E", "to": "X2", "distance": 12.0, "width": 2.0, "type": "datar", "is_stairs": false, "accessible": true, "active": true}
+  ]
+}

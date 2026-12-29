@@ -1,0 +1,501 @@
+{
+  "name": "Gedung Kuliah Dua Lantai (denah sintetis)",
+  "directed": false,
+  "units": "meter dan detik",
+  "parameters": {
+    "v_datar": 1.2,
+    "v_tangga": 0.7,
+    "k_padat": {
+      "lancar": 1.0,
+      "sedang": 1.25,
+      "padat": 1.5
+    },
+    "k_asap": {
+      "tidak": 1.0,
+      "ringan": 1.5
+    },
+    "tinggi_lantai": 4.0
+  },
+  "nodes": [
+    {
+      "id": "L1_K1",
+      "x": 6,
+      "y": 8,
+      "floor": 1,
+      "label": "Koridor 1 lantai 1",
+      "type": "koridor"
+    },
+    {
+      "id": "L1_K2",
+      "x": 18,
+      "y": 8,
+      "floor": 1,
+      "label": "Koridor 2 lantai 1",
+      "type": "persimpangan"
+    },
+    {
+      "id": "L1_K3",
+      "x": 30,
+      "y": 8,
+      "floor": 1,
+      "label": "Koridor 3 lantai 1",
+      "type": "persimpangan"
+    },
+    {
+      "id": "L1_K4",
+      "x": 42,
+      "y": 8,
+      "floor": 1,
+      "label": "Koridor 4 lantai 1",
+      "type": "koridor"
+    },
+    {
+      "id": "L1_LOBI",
+      "x": 18,
+      "y": 4,
+      "floor": 1,
+      "label": "Lobi utama",
+      "type": "persimpangan"
+    },
+    {
+      "id": "R101",
+      "x": 6,
+      "y": 13,
+      "floor": 1,
+      "label": "Ruang 101",
+      "type": "kelas"
+    },
+    {
+      "id": "R102",
+      "x": 18,
+      "y": 13,
+      "floor": 1,
+      "label": "Ruang 102",
+      "type": "kelas"
+    },
+    {
+      "id": "LAB1",
+      "x": 30,
+      "y": 13,
+      "floor": 1,
+      "label": "Lab Komputer 1",
+      "type": "lab"
+    },
+    {
+      "id": "ADM1",
+      "x": 42,
+      "y": 13,
+      "floor": 1,
+      "label": "Ruang Administrasi",
+      "type": "kantor"
+    },
+    {
+      "id": "TGA1",
+      "x": 6,
+      "y": 3,
+      "floor": 1,
+      "label": "Tangga A lantai 1",
+      "type": "tangga"
+    },
+    {
+      "id": "TGB1",
+      "x": 42,
+      "y": 3,
+      "floor": 1,
+      "label": "Tangga B lantai 1",
+      "type": "tangga"
+    },
+    {
+      "id": "LIFT1",
+      "x": 22,
+      "y": 4,
+      "floor": 1,
+      "label": "Lift lantai 1",
+      "type": "lift"
+    },
+    {
+      "id": "EXIT_BARAT",
+      "x": 0,
+      "y": 8,
+      "floor": 1,
+      "label": "Pintu keluar barat",
+      "type": "exit"
+    },
+    {
+      "id": "EXIT_UTAMA",
+      "x": 18,
+      "y": 0,
+      "floor": 1,
+      "label": "Pintu keluar utama",
+      "type": "exit"
+    },
+    {
+      "id": "EXIT_TIMUR",
+      "x": 48,
+      "y": 8,
+      "floor": 1,
+      "label": "Pintu keluar timur",
+      "type": "exit"
+    },
+    {
+      "id": "L2_K1",
+      "x": 6,
+      "y": 8,
+      "floor": 2,
+      "label": "Koridor 1 lantai 2",
+      "type": "koridor"
+    },
+    {
+      "id": "L2_K2",
+      "x": 18,
+      "y": 8,
+      "floor": 2,
+      "label": "Koridor 2 lantai 2",
+      "type": "persimpangan"
+    },
+    {
+      "id": "L2_K3",
+      "x": 30,
+      "y": 8,
+      "floor": 2,
+      "label": "Koridor 3 lantai 2",
+      "type": "koridor"
+    },
+    {
+      "id": "L2_K4",
+      "x": 42,
+      "y": 8,
+      "floor": 2,
+      "label": "Koridor 4 lantai 2",
+      "type": "koridor"
+    },
+    {
+      "id": "R201",
+      "x": 6,
+      "y": 13,
+      "floor": 2,
+      "label": "Ruang 201",
+      "type": "kelas"
+    },
+    {
+      "id": "R202",
+      "x": 18,
+      "y": 13,
+      "floor": 2,
+      "label": "Ruang 202",
+      "type": "kelas"
+    },
+    {
+      "id": "LAB2",
+      "x": 30,
+      "y": 13,
+      "floor": 2,
+      "label": "Lab Komputer 2",
+      "type": "lab"
+    },
+    {
+      "id": "R203",
+      "x": 42,
+      "y": 13,
+      "floor": 2,
+      "label": "Ruang 203",
+      "type": "kelas"
+    },
+    {
+      "id": "TGA2",
+      "x": 6,
+      "y": 3,
+      "floor": 2,
+      "label": "Tangga A lantai 2",
+      "type": "tangga"
+    },
+    {
+      "id": "TGB2",
+      "x": 42,
+      "y": 3,
+      "floor": 2,
+      "label": "Tangga B lantai 2",
+      "type": "tangga"
+    },
+    {
+      "id": "LIFT2",
+      "x": 22,
+      "y": 4,
+      "floor": 2,
+      "label": "Lift lantai 2",
+      "type": "lift"
+    }
+  ],
+  "edges": [
+    {
+      "from": "L1_K1",
+      "to": "L1_K2",
+      "distance": 12.0,
+      "width": 2.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K2",
+      "to": "L1_K3",
+      "distance": 12.0,
+      "width": 2.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K3",
+      "to": "L1_K4",
+      "distance": 12.0,
+      "width": 2.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L2_K1",
+      "to": "L2_K2",
+      "distance": 12.0,
+      "width": 2.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L2_K2",
+      "to": "L2_K3",
+      "distance": 12.0,
+      "width": 2.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L2_K3",
+      "to": "L2_K4",
+      "distance": 12.0,
+      "width": 2.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "R101",
+      "to": "L1_K1",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "R102",
+      "to": "L1_K2",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "LAB1",
+      "to": "L1_K3",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "ADM1",
+      "to": "L1_K4",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "R201",
+      "to": "L2_K1",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "R202",
+      "to": "L2_K2",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "LAB2",
+      "to": "L2_K3",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "R203",
+      "to": "L2_K4",
+      "distance": 5.0,
+      "width": 1.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K1",
+      "to": "TGA1",
+      "distance": 5.0,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K4",
+      "to": "TGB1",
+      "distance": 5.0,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L2_K1",
+      "to": "TGA2",
+      "distance": 5.0,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L2_K4",
+      "to": "TGB2",
+      "distance": 5.0,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K2",
+      "to": "L1_LOBI",
+      "distance": 4.0,
+      "width": 3.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_LOBI",
+      "to": "EXIT_UTAMA",
+      "distance": 4.0,
+      "width": 3.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K4",
+      "to": "EXIT_TIMUR",
+      "distance": 6.0,
+      "width": 2.0,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_LOBI",
+      "to": "LIFT1",
+      "distance": 4.0,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L2_K2",
+      "to": "LIFT2",
+      "distance": 5.7,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": true,
+      "active": true
+    },
+    {
+      "from": "L1_K1",
+      "to": "EXIT_BARAT",
+      "distance": 6.0,
+      "width": 1.5,
+      "type": "datar",
+      "is_stairs": false,
+      "accessible": false,
+      "active": true
+    },
+    {
+      "from": "TGA1",
+      "to": "TGA2",
+      "distance": 9.8,
+      "width": 1.5,
+      "type": "tangga",
+      "is_stairs": true,
+      "accessible": false,
+      "active": true
+    },
+    {
+      "from": "TGB1",
+      "to": "TGB2",
+      "distance": 9.8,
+      "width": 1.5,
+      "type": "tangga",
+      "is_stairs": true,
+      "accessible": false,
+      "active": true
+    },
+    {
+      "from": "LIFT1",
+      "to": "LIFT2",
+      "distance": 4.0,
+      "width": 1.5,
+      "type": "lift",
+      "is_stairs": false,
+      "accessible": true,
+      "active": false
+    }
+  ]
+}
